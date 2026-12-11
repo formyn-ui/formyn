@@ -1,0 +1,11 @@
+pnpm-lock.yaml
+research/sources/
+dist/
+.turbo/
+.next/
+CHANGELOG.md
+.taste-skill/
+apps/www/.generated/
+apps/www/content/docs/components/
+apps/www/.next/
+apps/www/next-env.d.ts

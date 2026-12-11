@@ -1,0 +1,151 @@
+/* Landing page only. Brand colors via --site-*; live fragments use neutral component tokens. */
+
+.site {
+  --margin: clamp(20px, 3.2vw, 48px);
+  --step-display: clamp(44px, 5.4vw, 84px);
+  --step-h2: clamp(32px, 3.4vw, 54px);
+  --step-statement: clamp(24px, 2.4vw, 36px);
+  --step-lead: 18px;
+  --step-body: 16px;
+  background: var(--site-ground);
+  color: var(--site-ink);
+}
+
+.site .frame {
+  padding-inline: var(--margin);
+}
+
+/* The motif: the F's lower piece is a parallelogram leaning about 34° right. */
+.site .slant {
+  clip-path: polygon(0.5em 0, 100% 0, calc(100% - 0.5em) 100%, 0 100%);
+}
+.site .notch {
+  --cut: clamp(56px, 7vw, 120px);
+  clip-path: polygon(calc(var(--cut) * 0.68) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut));
+}
+
+.site .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  height: 48px;
+  padding-inline: 1.6em 1.8em;
+  font-weight: 600;
+  font-size: var(--step-body);
+  background: var(--site-accent);
+  color: var(--site-accent-ink);
+  clip-path: polygon(0.75em 0, 100% 0, calc(100% - 0.75em) 100%, 0 100%);
+  transition:
+    scale 150ms cubic-bezier(0.2, 0, 0, 1),
+    background-color 150ms ease-out;
+  -webkit-tap-highlight-color: transparent;
+}
+.site .btn:hover {
+  background: var(--color-ember-400);
+}
+.site .btn:active {
+  scale: 0.96;
+}
+.site .btn:focus-visible {
+  outline: 2px solid var(--site-ink);
+  outline-offset: 4px;
+}
+.site .link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  text-decoration-color: color-mix(in oklab, currentColor 35%, transparent);
+  transition: text-decoration-color 150ms ease-out;
+}
+.site .link:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Entrances: content is visible without JS; .js hides it until its section enters. */
+.js .site [data-reveal] > * {
+  opacity: 0;
+  translate: 0 24px;
+  transition:
+    opacity 600ms cubic-bezier(0.2, 0, 0, 1),
+    translate 700ms cubic-bezier(0.2, 0, 0, 1);
+  transition-delay: calc(var(--i, 0) * 80ms);
+}
+.js .site [data-reveal].is-in > * {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Signature move: the hero stage opens like a shutter from its notched corner. */
+@keyframes stage-open {
+  from {
+    clip-path: polygon(0 0, 0 0, 0 0, 0 0, 0 0);
+  }
+}
+@keyframes fragment-settle {
+  from {
+    scale: 1.06;
+    opacity: 0;
+  }
+}
+.site .stage-open {
+  animation: stage-open 1100ms cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+.site .fragment-settle {
+  transform-origin: 0 0;
+  animation: fragment-settle 1100ms cubic-bezier(0.2, 0, 0, 1) 250ms both;
+}
+
+/* Showcase: the motif drifts slowly; the object crossfades. */
+@keyframes drift {
+  50% {
+    translate: 1.5% -1.5%;
+  }
+}
+.site .drift {
+  animation: drift 14s ease-in-out infinite;
+}
+.site .swap-in {
+  animation: swap 300ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+@keyframes swap {
+  from {
+    opacity: 0;
+    scale: 0.98;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .site [data-reveal] > * {
+    translate: 0 0;
+    transition: opacity 300ms ease-out;
+  }
+  .site .stage-open,
+  .site .fragment-settle,
+  .site .drift {
+    animation: none;
+  }
+  .site .swap-in {
+    animation-name: fade;
+  }
+  .site .btn:active {
+    scale: 1;
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.sr-only-focusable:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* The landing page has no sidebar to keep steady; give the reserved gutter back. */
+html:has(.site) {
+  scrollbar-gutter: auto;
+}

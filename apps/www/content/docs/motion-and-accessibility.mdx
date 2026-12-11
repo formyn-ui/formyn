@@ -1,0 +1,30 @@
+---
+title: Motion & accessibility
+description: The motion rules every Formyn component follows, and how each one is checked.
+---
+
+## Motion rules
+
+- **Purpose first.** Motion explains where something came from or confirms an action. Frequent actions, like menu highlights, don't animate.
+- **From the trigger.** Popovers, menus and selects scale from the element that opened them.
+- **Quick out.** Enters take about 200ms, exits about 150ms.
+- **Named properties.** Transitions list the properties they change, never `all`.
+- **Press feedback.** Buttons scale to 0.96 when pressed, never when disabled.
+- **Interruptible.** Indicators like the tab pill use CSS transitions, so they retarget smoothly when you click again mid-move.
+
+<Preview name="tabs/default" />
+
+## Reduced motion
+
+When someone turns on reduced motion, components keep their meaning and drop the travel. Overlays cross-fade in place, sheets fade instead of sliding, accordions open instantly, and the spinner slows down rather than freezing. Each component page states its behavior.
+
+## Reduced transparency and high contrast
+
+Frosted surfaces fall back to solid colors when `prefers-contrast: more` is set or when the browser can't blur.
+
+## How components are checked
+
+- Unit tests for keyboard behavior and state.
+- [axe-core](https://github.com/dequelabs/axe-core) on every demo. Any violation fails the build.
+- Visual snapshots of every demo in light and dark.
+- Input borders and focus rings meet 3:1 contrast. Text meets 4.5:1.

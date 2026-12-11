@@ -1,0 +1,6 @@
+.next/
+.generated/
+content/docs/components/
+public/r/
+next-env.d.ts
+.source/

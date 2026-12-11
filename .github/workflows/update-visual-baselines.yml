@@ -1,0 +1,30 @@
+name: Update visual baselines
+
+# Run manually after an intended visual change. Regenerates Linux screenshots and opens a PR.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm --filter @formyn/tokens build
+      - run: pnpm --filter @formyn-internal/playground exec playwright install --with-deps chromium
+      - run: pnpm --filter @formyn-internal/playground test:visual --update-snapshots
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/visual-baselines
+          title: "chore: update visual baselines"
+          commit-message: "chore: update visual baselines"
+          add-paths: apps/playground/tests/__snapshots__/linux

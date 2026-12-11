@@ -1,0 +1,844 @@
+source,category,name,license
+shadcn/ui,primitive,accordion,MIT
+shadcn/ui,primitive,alert,MIT
+shadcn/ui,primitive,alert-dialog,MIT
+shadcn/ui,primitive,aspect-ratio,MIT
+shadcn/ui,primitive,attachment,MIT
+shadcn/ui,primitive,avatar,MIT
+shadcn/ui,primitive,badge,MIT
+shadcn/ui,primitive,breadcrumb,MIT
+shadcn/ui,primitive,bubble,MIT
+shadcn/ui,primitive,button,MIT
+shadcn/ui,primitive,button-group,MIT
+shadcn/ui,primitive,calendar,MIT
+shadcn/ui,primitive,card,MIT
+shadcn/ui,primitive,carousel,MIT
+shadcn/ui,primitive,chart,MIT
+shadcn/ui,primitive,checkbox,MIT
+shadcn/ui,primitive,code-block,MIT
+shadcn/ui,primitive,collapsible,MIT
+shadcn/ui,primitive,combobox,MIT
+shadcn/ui,primitive,command,MIT
+shadcn/ui,primitive,context-menu,MIT
+shadcn/ui,primitive,dialog,MIT
+shadcn/ui,primitive,direction,MIT
+shadcn/ui,primitive,drawer,MIT
+shadcn/ui,primitive,dropdown-menu,MIT
+shadcn/ui,primitive,empty,MIT
+shadcn/ui,primitive,field,MIT
+shadcn/ui,primitive,form,MIT
+shadcn/ui,primitive,hover-card,MIT
+shadcn/ui,primitive,input,MIT
+shadcn/ui,primitive,input-group,MIT
+shadcn/ui,primitive,input-otp,MIT
+shadcn/ui,primitive,item,MIT
+shadcn/ui,primitive,kbd,MIT
+shadcn/ui,primitive,label,MIT
+shadcn/ui,primitive,marker,MIT
+shadcn/ui,primitive,menubar,MIT
+shadcn/ui,primitive,message,MIT
+shadcn/ui,primitive,message-scroller,MIT
+shadcn/ui,primitive,native-select,MIT
+shadcn/ui,primitive,navigation-menu,MIT
+shadcn/ui,primitive,pagination,MIT
+shadcn/ui,primitive,popover,MIT
+shadcn/ui,primitive,progress,MIT
+shadcn/ui,primitive,questionnaire,MIT
+shadcn/ui,primitive,radio-group,MIT
+shadcn/ui,primitive,resizable,MIT
+shadcn/ui,primitive,scroll-area,MIT
+shadcn/ui,primitive,select,MIT
+shadcn/ui,primitive,separator,MIT
+shadcn/ui,primitive,sheet,MIT
+shadcn/ui,primitive,sidebar,MIT
+shadcn/ui,primitive,skeleton,MIT
+shadcn/ui,primitive,slider,MIT
+shadcn/ui,primitive,sonner,MIT
+shadcn/ui,primitive,spinner,MIT
+shadcn/ui,primitive,switch,MIT
+shadcn/ui,primitive,table,MIT
+shadcn/ui,primitive,tabs,MIT
+shadcn/ui,primitive,textarea,MIT
+shadcn/ui,primitive,toast,MIT
+shadcn/ui,primitive,toggle,MIT
+shadcn/ui,primitive,toggle-group,MIT
+shadcn/ui,primitive,tooltip,MIT
+shadcn/ui,primitive,trace,MIT
+Magic UI,effect,magic-card,MIT
+Magic UI,effect,android,MIT
+Magic UI,effect,warp-background,MIT
+Magic UI,effect,line-shadow-text,MIT
+Magic UI,effect,aurora-text,MIT
+Magic UI,effect,morphing-text,MIT
+Magic UI,effect,scroll-progress,MIT
+Magic UI,effect,lens,MIT
+Magic UI,effect,pointer,MIT
+Magic UI,effect,smooth-cursor,MIT
+Magic UI,effect,progressive-blur,MIT
+Magic UI,effect,neon-gradient-card,MIT
+Magic UI,effect,noise-texture,MIT
+Magic UI,effect,meteors,MIT
+Magic UI,effect,grid-pattern,MIT
+Magic UI,effect,hexagon-pattern,MIT
+Magic UI,effect,striped-pattern,MIT
+Magic UI,effect,interactive-grid-pattern,MIT
+Magic UI,effect,dot-pattern,MIT
+Magic UI,effect,flickering-grid,MIT
+Magic UI,effect,hero-video-dialog,MIT
+Magic UI,effect,code-comparison,MIT
+Magic UI,effect,marquee,MIT
+Magic UI,effect,globe,MIT
+Magic UI,effect,glyph-matrix,MIT
+Magic UI,effect,glare-hover,MIT
+Magic UI,effect,shimmer-button,MIT
+Magic UI,effect,tweet-card,MIT
+Magic UI,effect,client-tweet-card,MIT
+Magic UI,effect,bento-grid,MIT
+Magic UI,effect,particles,MIT
+Magic UI,effect,number-ticker,MIT
+Magic UI,effect,ripple,MIT
+Magic UI,effect,retro-grid,MIT
+Magic UI,effect,animated-list,MIT
+Magic UI,effect,animated-shiny-text,MIT
+Magic UI,effect,animated-grid-pattern,MIT
+Magic UI,effect,border-beam,MIT
+Magic UI,effect,animated-beam,MIT
+Magic UI,effect,text-reveal,MIT
+Magic UI,effect,dia-text-reveal,MIT
+Magic UI,effect,hyper-text,MIT
+Magic UI,effect,animated-gradient-text,MIT
+Magic UI,effect,orbiting-circles,MIT
+Magic UI,effect,dock,MIT
+Magic UI,effect,word-rotate,MIT
+Magic UI,effect,avatar-circles,MIT
+Magic UI,effect,typing-animation,MIT
+Magic UI,effect,sparkles-text,MIT
+Magic UI,effect,spinning-text,MIT
+Magic UI,effect,comic-text,MIT
+Magic UI,effect,icon-cloud,MIT
+Magic UI,effect,text-animate,MIT
+Magic UI,effect,scroll-based-velocity,MIT
+Magic UI,effect,shiny-button,MIT
+Magic UI,effect,shine-border,MIT
+Magic UI,effect,animated-circular-progress-bar,MIT
+Magic UI,effect,confetti,MIT
+Magic UI,effect,cool-mode,MIT
+Magic UI,effect,pulsating-button,MIT
+Magic UI,effect,ripple-button,MIT
+Magic UI,effect,file-tree,MIT
+Magic UI,effect,blur-fade,MIT
+Magic UI,effect,safari,MIT
+Magic UI,effect,iphone,MIT
+Magic UI,effect,rainbow-button,MIT
+Magic UI,effect,interactive-hover-button,MIT
+Magic UI,effect,terminal,MIT
+Magic UI,effect,video-text,MIT
+Magic UI,effect,pixel-image,MIT
+Magic UI,effect,highlighter,MIT
+Magic UI,effect,animated-theme-toggler,MIT
+Magic UI,effect,light-rays,MIT
+Magic UI,effect,dotted-map,MIT
+Magic UI,effect,backlight,MIT
+Magic UI,effect,kinetic-text,MIT
+Magic UI,effect,text-3d-flip,MIT
+Magic UI,effect,floating-3d-particles,MIT
+Magic UI,effect,dither,MIT
+Aceternity UI,effect,grid,Aceternity license (no redistribution)
+Aceternity UI,effect,moving-line,Aceternity license (no redistribution)
+Aceternity UI,effect,sparkles,Aceternity license (no redistribution)
+Aceternity UI,effect,spotlight,Aceternity license (no redistribution)
+Aceternity UI,effect,glowing-stars,Aceternity license (no redistribution)
+Aceternity UI,effect,text-reveal-card,Aceternity license (no redistribution)
+Aceternity UI,effect,animated-tooltip,Aceternity license (no redistribution)
+Aceternity UI,effect,following-pointer,Aceternity license (no redistribution)
+Aceternity UI,effect,background-beams,Aceternity license (no redistribution)
+Aceternity UI,effect,svg-mask-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,infinite-moving-cards,Aceternity license (no redistribution)
+Aceternity UI,effect,3d-pin,Aceternity license (no redistribution)
+Aceternity UI,effect,evervault-card,Aceternity license (no redistribution)
+Aceternity UI,effect,parallax-scroll,Aceternity license (no redistribution)
+Aceternity UI,effect,parallax-scroll-2,Aceternity license (no redistribution)
+Aceternity UI,effect,parallax-hero-images,Aceternity license (no redistribution)
+Aceternity UI,effect,tracing-beam,Aceternity license (no redistribution)
+Aceternity UI,effect,container-scroll-animation,Aceternity license (no redistribution)
+Aceternity UI,effect,text-generate-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,meteors,Aceternity license (no redistribution)
+Aceternity UI,effect,card-stack,Aceternity license (no redistribution)
+Aceternity UI,effect,moving-border,Aceternity license (no redistribution)
+Aceternity UI,effect,lamp,Aceternity license (no redistribution)
+Aceternity UI,effect,sticky-scroll-reveal,Aceternity license (no redistribution)
+Aceternity UI,effect,floating-navbar,Aceternity license (no redistribution)
+Aceternity UI,effect,navbar-menu,Aceternity license (no redistribution)
+Aceternity UI,effect,tailwindcss-buttons,Aceternity license (no redistribution)
+Aceternity UI,effect,bento-grid,Aceternity license (no redistribution)
+Aceternity UI,effect,card-hover-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,google-gemini-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,gooey-input,Aceternity license (no redistribution)
+Aceternity UI,effect,typewriter-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,background-boxes,Aceternity license (no redistribution)
+Aceternity UI,effect,3d-card,Aceternity license (no redistribution)
+Aceternity UI,effect,images-slider,Aceternity license (no redistribution)
+Aceternity UI,effect,direction-aware-hover,Aceternity license (no redistribution)
+Aceternity UI,effect,tabs,Aceternity license (no redistribution)
+Aceternity UI,effect,hero-parallax,Aceternity license (no redistribution)
+Aceternity UI,effect,wavy-background,Aceternity license (no redistribution)
+Aceternity UI,effect,background-gradient,Aceternity license (no redistribution)
+Aceternity UI,effect,layout-grid,Aceternity license (no redistribution)
+Aceternity UI,effect,background-gradient-animation,Aceternity license (no redistribution)
+Aceternity UI,effect,macbook-scroll,Aceternity license (no redistribution)
+Aceternity UI,effect,input,Aceternity license (no redistribution)
+Aceternity UI,effect,label,Aceternity license (no redistribution)
+Aceternity UI,effect,multi-step-loader,Aceternity license (no redistribution)
+Aceternity UI,effect,globe,Aceternity license (no redistribution)
+Aceternity UI,effect,aurora-background,Aceternity license (no redistribution)
+Aceternity UI,effect,canvas-reveal-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,hover-border-gradient,Aceternity license (no redistribution)
+Aceternity UI,effect,hero-highlight,Aceternity license (no redistribution)
+Aceternity UI,effect,vortex,Aceternity license (no redistribution)
+Aceternity UI,effect,wobble-card,Aceternity license (no redistribution)
+Aceternity UI,effect,placeholders-and-vanish-input,Aceternity license (no redistribution)
+Aceternity UI,effect,flip-words,Aceternity license (no redistribution)
+Aceternity UI,effect,link-preview,Aceternity license (no redistribution)
+Aceternity UI,effect,glare-card,Aceternity license (no redistribution)
+Aceternity UI,effect,animated-modal,Aceternity license (no redistribution)
+Aceternity UI,effect,sidebar,Aceternity license (no redistribution)
+Aceternity UI,effect,apple-cards-carousel,Aceternity license (no redistribution)
+Aceternity UI,effect,shooting-stars,Aceternity license (no redistribution)
+Aceternity UI,effect,stars-background,Aceternity license (no redistribution)
+Aceternity UI,effect,compare,Aceternity license (no redistribution)
+Aceternity UI,effect,card-spotlight,Aceternity license (no redistribution)
+Aceternity UI,effect,cover,Aceternity license (no redistribution)
+Aceternity UI,effect,file-upload,Aceternity license (no redistribution)
+Aceternity UI,effect,floating-dock,Aceternity license (no redistribution)
+Aceternity UI,effect,focus-cards,Aceternity license (no redistribution)
+Aceternity UI,effect,background-beams-with-collision,Aceternity license (no redistribution)
+Aceternity UI,effect,timeline,Aceternity license (no redistribution)
+Aceternity UI,effect,text-hover-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,lens,Aceternity license (no redistribution)
+Aceternity UI,effect,background-lines,Aceternity license (no redistribution)
+Aceternity UI,effect,animated-testimonials,Aceternity license (no redistribution)
+Aceternity UI,effect,world-map,Aceternity license (no redistribution)
+Aceternity UI,effect,code-block,Aceternity license (no redistribution)
+Aceternity UI,effect,carousel,Aceternity license (no redistribution)
+Aceternity UI,effect,colourful-text,Aceternity license (no redistribution)
+Aceternity UI,effect,squiggly-text,Aceternity license (no redistribution)
+Aceternity UI,effect,magnetic-button,Aceternity license (no redistribution)
+Aceternity UI,effect,notch,Aceternity license (no redistribution)
+Aceternity UI,effect,spotlight-new,Aceternity license (no redistribution)
+Aceternity UI,effect,glowing-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,3d-marquee,Aceternity license (no redistribution)
+Aceternity UI,effect,container-text-flip,Aceternity license (no redistribution)
+Aceternity UI,effect,resizable-navbar,Aceternity license (no redistribution)
+Aceternity UI,effect,draggable-card,Aceternity license (no redistribution)
+Aceternity UI,effect,sticky-banner,Aceternity license (no redistribution)
+Aceternity UI,effect,pointer-highlight,Aceternity license (no redistribution)
+Aceternity UI,effect,stateful-button,Aceternity license (no redistribution)
+Aceternity UI,effect,loader,Aceternity license (no redistribution)
+Aceternity UI,effect,image-generation-loader,Aceternity license (no redistribution)
+Aceternity UI,effect,comet-card,Aceternity license (no redistribution)
+Aceternity UI,effect,background-ripple-effect,Aceternity license (no redistribution)
+Aceternity UI,effect,pixelated-canvas,Aceternity license (no redistribution)
+Aceternity UI,effect,canvas-text,Aceternity license (no redistribution)
+Aceternity UI,effect,layout-text-flip,Aceternity license (no redistribution)
+Aceternity UI,effect,dotted-glow-background,Aceternity license (no redistribution)
+Aceternity UI,effect,tooltip-card,Aceternity license (no redistribution)
+Aceternity UI,effect,encrypted-text,Aceternity license (no redistribution)
+Aceternity UI,effect,noise-background,Aceternity license (no redistribution)
+Aceternity UI,effect,dither-shader,Aceternity license (no redistribution)
+Aceternity UI,effect,cloud-shader,Aceternity license (no redistribution)
+Aceternity UI,effect,chromatic-image,Aceternity license (no redistribution)
+Aceternity UI,effect,webcam-pixel-grid,Aceternity license (no redistribution)
+Aceternity UI,effect,images-badge,Aceternity license (no redistribution)
+Aceternity UI,effect,keyboard,Aceternity license (no redistribution)
+Aceternity UI,effect,terminal,Aceternity license (no redistribution)
+Aceternity UI,effect,3d-globe,Aceternity license (no redistribution)
+Aceternity UI,effect,ascii-art,Aceternity license (no redistribution)
+Aceternity UI,effect,scales,Aceternity license (no redistribution)
+Aceternity UI,effect,text-flipping-board,Aceternity license (no redistribution)
+Aceternity UI,effect,background-cubes-grid,Aceternity license (no redistribution)
+Aceternity UI,effect,liquid-glass,Aceternity license (no redistribution)
+Aceternity UI,block,cards-demo-1,Aceternity license (no redistribution)
+Aceternity UI,block,cards-demo-2,Aceternity license (no redistribution)
+Aceternity UI,block,cards-demo-3,Aceternity license (no redistribution)
+Aceternity UI,block,expandable-card-on-click,Aceternity license (no redistribution)
+Aceternity UI,block,features-section-demo-1,Aceternity license (no redistribution)
+Aceternity UI,block,features-section-demo-2,Aceternity license (no redistribution)
+Aceternity UI,block,features-section-demo-3,Aceternity license (no redistribution)
+Aceternity UI,block,features-with-sticky-scroll,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-centered-image,Aceternity license (no redistribution)
+Aceternity UI,block,modern-hero-with-gradients,Aceternity license (no redistribution)
+Aceternity UI,block,two-column-with-image,Aceternity license (no redistribution)
+Aceternity UI,block,full-background-image-with-text,Aceternity license (no redistribution)
+Aceternity UI,block,centered-around-testimonials,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-images-grid-and-navbar,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-beams-and-grid,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-noise-background,Aceternity license (no redistribution)
+Aceternity UI,block,logo-cloud-marquee,Aceternity license (no redistribution)
+Aceternity UI,block,logos-with-blur-flip,Aceternity license (no redistribution)
+Aceternity UI,block,spotlight-logo-cloud,Aceternity license (no redistribution)
+Aceternity UI,block,three-column-bento-grid,Aceternity license (no redistribution)
+Aceternity UI,block,three-columns-with-images,Aceternity license (no redistribution)
+Aceternity UI,block,bento-grid-example-three,Aceternity license (no redistribution)
+Aceternity UI,block,simple-cta-with-images,Aceternity license (no redistribution)
+Aceternity UI,block,cta-with-masonry-images,Aceternity license (no redistribution)
+Aceternity UI,block,cta-centered-masonry-gallery,Aceternity license (no redistribution)
+Aceternity UI,block,cta-with-background-noise,Aceternity license (no redistribution)
+Aceternity UI,block,cta-with-centered-text,Aceternity license (no redistribution)
+Aceternity UI,block,cta-with-dashed-grid-lines,Aceternity license (no redistribution)
+Aceternity UI,block,cta-with-right-gradient-and-animation,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-grid-with-centered-carousel,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-marquee-grid,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-marquee-grid-boxed,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-masonry-grid,Aceternity license (no redistribution)
+Aceternity UI,block,simple-pricing-with-three-tiers,Aceternity license (no redistribution)
+Aceternity UI,block,pricing-with-switch,Aceternity license (no redistribution)
+Aceternity UI,block,pricing-with-switch-and-add-on,Aceternity license (no redistribution)
+Aceternity UI,block,pricing-minimal,Aceternity license (no redistribution)
+Aceternity UI,block,simple-navbar-with-hover-effects,Aceternity license (no redistribution)
+Aceternity UI,block,navbar-with-children,Aceternity license (no redistribution)
+Aceternity UI,block,simple-footer-with-four-grids,Aceternity license (no redistribution)
+Aceternity UI,block,footer-with-grid,Aceternity license (no redistribution)
+Aceternity UI,block,footer-with-big-text,Aceternity license (no redistribution)
+Aceternity UI,block,centered-with-logo,Aceternity license (no redistribution)
+Aceternity UI,block,registration-form-with-images,Aceternity license (no redistribution)
+Aceternity UI,block,login-with-socials-and-email,Aceternity license (no redistribution)
+Aceternity UI,block,login-signup-minimal,Aceternity license (no redistribution)
+Aceternity UI,block,premium-auth-split,Aceternity license (no redistribution)
+Aceternity UI,block,contact-form-grid-with-details,Aceternity license (no redistribution)
+Aceternity UI,block,simple-centered-contact-form,Aceternity license (no redistribution)
+Aceternity UI,block,blog-with-search,Aceternity license (no redistribution)
+Aceternity UI,block,blog-with-search-magazine,Aceternity license (no redistribution)
+Aceternity UI,block,blog-with-categories,Aceternity license (no redistribution)
+Aceternity UI,block,simple-blog-with-grid,Aceternity license (no redistribution)
+Aceternity UI,block,playful-hero-section,Aceternity license (no redistribution)
+Aceternity UI,block,frequently-asked-questions-accordion,Aceternity license (no redistribution)
+Aceternity UI,block,simple-faqs-with-background,Aceternity license (no redistribution)
+Aceternity UI,block,faqs-with-grid,Aceternity license (no redistribution)
+Aceternity UI,block,simple-sidebar-with-hover,Aceternity license (no redistribution)
+Aceternity UI,block,collapsible-sidebar,Aceternity license (no redistribution)
+Aceternity UI,block,grouped-sidebar,Aceternity license (no redistribution)
+Aceternity UI,block,blog-content-centered,Aceternity license (no redistribution)
+Aceternity UI,block,blog-content-with-toc,Aceternity license (no redistribution)
+Aceternity UI,block,stats-for-changelog,Aceternity license (no redistribution)
+Aceternity UI,block,stats-with-number-ticker,Aceternity license (no redistribution)
+Aceternity UI,block,stats-with-grid-background,Aceternity license (no redistribution)
+Aceternity UI,block,stats-with-gradient,Aceternity license (no redistribution)
+Aceternity UI,block,background-with-full-video,Aceternity license (no redistribution)
+Aceternity UI,block,background-lines,Aceternity license (no redistribution)
+Aceternity UI,block,background-with-shooting-stars,Aceternity license (no redistribution)
+Aceternity UI,block,background-dots,Aceternity license (no redistribution)
+Aceternity UI,block,background-dots-masked,Aceternity license (no redistribution)
+Aceternity UI,block,background-dots-masked-vertical,Aceternity license (no redistribution)
+Aceternity UI,block,background-grid-with-dots,Aceternity license (no redistribution)
+Aceternity UI,block,background-grid-with-dots-and-animations,Aceternity license (no redistribution)
+Aceternity UI,block,background-with-skewed-rectangles,Aceternity license (no redistribution)
+Aceternity UI,block,background-with-skewed-lines,Aceternity license (no redistribution)
+Aceternity UI,block,background-noise-grid,Aceternity license (no redistribution)
+Aceternity UI,block,text-animation-flipping-words-demo,Aceternity license (no redistribution)
+Aceternity UI,block,text-animation-typewriter-effect-demo,Aceternity license (no redistribution)
+Aceternity UI,block,text-animation-blur-fade-in-demo,Aceternity license (no redistribution)
+Aceternity UI,block,text-generate-typewriter,Aceternity license (no redistribution)
+Aceternity UI,block,login-form-with-gradient,Aceternity license (no redistribution)
+Aceternity UI,block,navbar-classic,Aceternity license (no redistribution)
+Aceternity UI,block,navbar-mega,Aceternity license (no redistribution)
+Aceternity UI,block,navbar-dark-shadow,Aceternity license (no redistribution)
+Aceternity UI,block,navbar-pill,Aceternity license (no redistribution)
+Aceternity UI,block,navbar-underline,Aceternity license (no redistribution)
+Aceternity UI,block,masonry-bento-grid-with-images,Aceternity license (no redistribution)
+Aceternity UI,block,minimal-hero-section-with-parallax-images,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-image-and-scales,Aceternity license (no redistribution)
+Aceternity UI,block,logo-cloud-with-blur-animation,Aceternity license (no redistribution)
+Aceternity UI,block,logo-cloud-with-swap-animation,Aceternity license (no redistribution)
+Aceternity UI,block,single-row-logo-cloud,Aceternity license (no redistribution)
+Aceternity UI,block,logo-cloud-multiple-rows,Aceternity license (no redistribution)
+Aceternity UI,block,features-grid-with-large-skeletons,Aceternity license (no redistribution)
+Aceternity UI,block,pricing-page-with-featured-and-enterprise,Aceternity license (no redistribution)
+Aceternity UI,block,bento-grid-with-skeletons,Aceternity license (no redistribution)
+Aceternity UI,block,dot-distortion-shader,Aceternity license (no redistribution)
+Aceternity UI,block,lines-gradient-shader,Aceternity license (no redistribution)
+Aceternity UI,block,spotlight-shader,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-background-and-navbar,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-multi-color-background,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-infinite-scroll-cards,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-background-with-drag,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-flickering-lights,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-tabs,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-mesh-gradient,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-shadow-and-scales,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-dither-background,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-dither-shader,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-framed-image-and-logos,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-chat-input,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-with-carousel,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-with-centered-highlight,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-photo-carousel,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-photo-carousel-tall,Aceternity license (no redistribution)
+Aceternity UI,block,features-section-with-skeletons,Aceternity license (no redistribution)
+Aceternity UI,block,chat-conversation,Aceternity license (no redistribution)
+Aceternity UI,block,folder-with-files,Aceternity license (no redistribution)
+Aceternity UI,block,collaborative-cursors,Aceternity license (no redistribution)
+Aceternity UI,block,testimonials-hover-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,contact-section-with-shader,Aceternity license (no redistribution)
+Aceternity UI,block,contact-with-dither-image,Aceternity license (no redistribution)
+Aceternity UI,block,team-section-with-scales,Aceternity license (no redistribution)
+Aceternity UI,block,team-section-with-light-background,Aceternity license (no redistribution)
+Aceternity UI,block,team-section-with-small-avatars,Aceternity license (no redistribution)
+Aceternity UI,block,team-section-with-timeline-cards,Aceternity license (no redistribution)
+Aceternity UI,block,empty-state-vertical-grid,Aceternity license (no redistribution)
+Aceternity UI,block,empty-state-with-cards,Aceternity license (no redistribution)
+Aceternity UI,block,empty-state-with-pictures,Aceternity license (no redistribution)
+Aceternity UI,block,empty-state-with-draggable-cards,Aceternity license (no redistribution)
+Aceternity UI,block,empty-state-with-stacked-cards,Aceternity license (no redistribution)
+Aceternity UI,block,feature-section-bento-skeletons,Aceternity license (no redistribution)
+Aceternity UI,block,uptime-status-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,rotating-tabs-with-text,Aceternity license (no redistribution)
+Aceternity UI,block,flipping-images-with-bar,Aceternity license (no redistribution)
+Aceternity UI,block,isometric-box,Aceternity license (no redistribution)
+Aceternity UI,block,features-with-isometric-blocks,Aceternity license (no redistribution)
+Aceternity UI,block,features-with-stacked-isometric-boxes,Aceternity license (no redistribution)
+Aceternity UI,block,macbook-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,iphone-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,dynamic-island,Aceternity license (no redistribution)
+Aceternity UI,block,ipad-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,bento-grid-illustrations,Aceternity license (no redistribution)
+Aceternity UI,block,world-map-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,keyboard-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,simple-login-with-grid-lines,Aceternity license (no redistribution)
+Aceternity UI,block,signup-with-guide-lines,Aceternity license (no redistribution)
+Aceternity UI,block,animated-beam-path-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,multi-illustration-bento,Aceternity license (no redistribution)
+Aceternity UI,block,feature-section-with-vertical-grids,Aceternity license (no redistribution)
+Aceternity UI,block,feature-section-with-horizontal-skeletons,Aceternity license (no redistribution)
+Aceternity UI,block,feature-section-with-centered-skeleton,Aceternity license (no redistribution)
+Aceternity UI,block,feature-section-with-terminal,Aceternity license (no redistribution)
+Aceternity UI,block,box-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,feature-with-inline-icons,Aceternity license (no redistribution)
+Aceternity UI,block,features-with-hover-and-text-animation,Aceternity license (no redistribution)
+Aceternity UI,block,pricing-with-header-and-icons,Aceternity license (no redistribution)
+Aceternity UI,block,pricing-with-icons,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-mousemove,Aceternity license (no redistribution)
+Aceternity UI,block,macbook-illustration-with-icons,Aceternity license (no redistribution)
+Aceternity UI,block,text-highlight-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,meeting-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,inline-icon-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,slider-illustration,Aceternity license (no redistribution)
+Aceternity UI,block,draggable-cards,Aceternity license (no redistribution)
+Aceternity UI,block,faqs-with-dashed-lines,Aceternity license (no redistribution)
+Aceternity UI,block,dither-features,Aceternity license (no redistribution)
+Aceternity UI,block,multicolored-features,Aceternity license (no redistribution)
+Aceternity UI,block,features-with-accordion-and-image,Aceternity license (no redistribution)
+Aceternity UI,block,multi-level-features-with-illustrations,Aceternity license (no redistribution)
+Aceternity UI,block,three-column-features-with-image,Aceternity license (no redistribution)
+Aceternity UI,block,features-with-square-edges,Aceternity license (no redistribution)
+Aceternity UI,block,hero-section-with-hub,Aceternity license (no redistribution)
+Aceternity UI,block,minimal-hero-with-huge-interactions,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-fluid-gradient-and-planner,Aceternity license (no redistribution)
+Aceternity UI,block,feature-grid-with-minimal-illustrations,Aceternity license (no redistribution)
+Aceternity UI,block,feature-grid-with-motion-and-tabs,Aceternity license (no redistribution)
+Aceternity UI,block,feature-grid-with-illustrations-and-bento,Aceternity license (no redistribution)
+Aceternity UI,block,about-us-section-with-cards,Aceternity license (no redistribution)
+Aceternity UI,block,ribbon-gradient-shader,Aceternity license (no redistribution)
+Aceternity UI,block,morphing-hero-section,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-logo-ticker-and-workspace,Aceternity license (no redistribution)
+Aceternity UI,block,hero-with-generated-prompt,Aceternity license (no redistribution)
+Aceternity UI,block,saas-landing-page,Aceternity license (no redistribution)
+Aceternity UI,block,meeting-notes-landing-page,Aceternity license (no redistribution)
+Aceternity UI,block,inference-landing-page,Aceternity license (no redistribution)
+Aceternity UI,block,product-landing-page,Aceternity license (no redistribution)
+Aceternity UI,block,ai-visibility-landing-page,Aceternity license (no redistribution)
+Aceternity UI,effect,image-particles,Aceternity license (no redistribution)
+Aceternity UI,effect,disintegrating-gallery,Aceternity license (no redistribution)
+Aceternity UI,effect,gravity-trail,Aceternity license (no redistribution)
+Aceternity UI,effect,hover-image-links,Aceternity license (no redistribution)
+Aceternity UI,effect,grid-zoom-image,Aceternity license (no redistribution)
+Aceternity UI,effect,infinite-card-grid,Aceternity license (no redistribution)
+Aceternity UI,effect,compare-slider,Aceternity license (no redistribution)
+Aceternity UI,effect,gooey-waitlist,Aceternity license (no redistribution)
+Aceternity UI,effect,speed-counter,Aceternity license (no redistribution)
+Aceternity UI,effect,matrix-trail,Aceternity license (no redistribution)
+Aceternity UI,effect,fluid-notch,Aceternity license (no redistribution)
+Aceternity UI,effect,paper-plane-send,Aceternity license (no redistribution)
+Aceternity UI,effect,paper-plane-globe,Aceternity license (no redistribution)
+Aceternity UI,effect,image-wave,Aceternity license (no redistribution)
+Aceternity UI,effect,direction-aware-selection,Aceternity license (no redistribution)
+Aceternity UI,effect,pixel-prompt-button,Aceternity license (no redistribution)
+Aceternity UI,effect,liquid-carousel,Aceternity license (no redistribution)
+Aceternity UI,effect,burn-carousel,Aceternity license (no redistribution)
+Aceternity UI,effect,preview-slider,Aceternity license (no redistribution)
+React Bits,Animations,AnimatedContent,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,BlobCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ClickSpark,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,Crosshair,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,CrystalizedBall,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,Cubes,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,CursorGrid,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,DitherVeil,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ElasticMesh,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ElectricBorder,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ElectricLogo,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,FadeContent,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,GhostCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,GlareHover,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,GlowCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,GradualBlur,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,HalftoneReveal,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ImageTrail,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,LaserFlow,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,LogoLoop,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,Magnet,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,MetaBalls,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,MetallicPaint,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,NeonLogo,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,Noise,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,OrbitImages,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,PixelSwap,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,PixelTrail,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,PixelTransition,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,Ribbons,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,RippleDistortion,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ScrollExpand,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,ShapeBlur,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,SplashCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,StarBorder,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,StickerPeel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,Strands,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,SwarmCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Animations,TargetCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,AcidSquares,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,AeroShards,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Antigravity,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Aurora,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Balatro,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Ballpit,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Beams,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,CRTWarp,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,ColorBends,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,DarkVeil,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Dither,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,DotField,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,DotGrid,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,EvilEye,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,FaultyTerminal,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Ferrofluid,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,FloatingLines,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,FluxLines,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Galaxy,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GhostFibers,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GradientASCII,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GradientBlinds,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GradientWaves,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Grainient,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GridDistortion,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GridMotion,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,GridScan,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Heatwave,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,HoloMosaic,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Hyperspeed,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Iridescence,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LetterGlitch,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LightPillar,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LightRays,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LightTunnel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Lightfall,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Lightning,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LineSpiral,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LineWaves,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LiquidChrome,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,LiquidEther,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,MagicRings,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,MagnetLines,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,MicroSlats,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,MoltenMetal,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,NeonGlyphs,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Orb,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Particles,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,PatternWaves,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,PixelBlast,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,PixelSnow,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Plasma,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,PlasmaWave,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Prism,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,PrismaticBurst,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Radar,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,RippleGrid,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Scanner,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,ShapeGrid,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,ShapeWaves,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,SideRays,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Silk,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,SlicedWaves,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,SoftAurora,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Threads,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Topography,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,Waves,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Backgrounds,WebThreads,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,AccordionGallery,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,AnimatedList,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,BorderGlow,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,BounceCards,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,BubbleMenu,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,CardNav,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,CardSwap,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Carousel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,ChromaGrid,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,CircularCarousel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,CircularGallery,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Counter,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,CurvedInput,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,DecayCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,DepthCarousel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Dock,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,DomeGallery,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,DriftWall,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,ElasticSlider,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,FlexCarousel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,FlowingMenu,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,FluidGlass,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,FlyingPosters,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Folder,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,GlassIcons,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,GlassSurface,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,GooeyNav,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,HoloCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,InfiniteMenu,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,InfiniteSpiral,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Lanyard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,LineSidebar,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,MagicBento,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Masonry,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,ModelViewer,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,MorphSlider,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,OptionWheel,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,PillNav,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,PixelCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,ProfileCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,ReflectiveCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,ScrollStack,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,SpecularButton,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,SpotlightCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Stack,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,StaggeredMenu,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,Stepper,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Components,TiltedCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,BellToggle,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,BranchedMenu,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,CallChip,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,CodeSlots,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,CometDial,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,DodgeField,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,FlipCard,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,FlyingButton,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,FolderFloat,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,FuseButton,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,GlideSelect,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,HoldButton,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,JellyRadio,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,LatticeLoader,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,PaperCrumple,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,PeekRating,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,PromptBar,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,PulseHeart,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,RefineFrame,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,RubberSegment,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,ScrubField,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,Shredder,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SlideCommit,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SlingButton,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SloshGauge,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SpringCheck,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SquishSwitch,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,StatusMark,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SwipeRow,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,SwipeToast,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,TearTicket,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,ThoughtLine,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,VoicePill,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,WakeSlider,MIT+Commons Clause (NO redistribution/ports)
+React Bits,Micro,WarmTooltip,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ASCIIText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,BlurText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,CircularText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,CountUp,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,CurvedLoop,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,DecryptedText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,DepthText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,EchoText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,FallingText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,FoldText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,FuzzyText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,GlitchText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,GradientText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,MaskedHeading,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ParticleText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,RotatingText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ScrambledText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ScrollFloat,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ScrollReveal,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ScrollVelocity,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,ShinyText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,Shuffle,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,SplitFlapText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,SplitText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,StrokeText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,TechText,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,TextCursor,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,TextLoop,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,TextPressure,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,TextType,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,TrueFocus,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,VariableProximity,MIT+Commons Clause (NO redistribution/ports)
+React Bits,TextAnimations,WarpText,MIT+Commons Clause (NO redistribution/ports)
+HeroUI v3,primitive,accordion,Apache-2.0
+HeroUI v3,primitive,alert-dialog,Apache-2.0
+HeroUI v3,primitive,alert,Apache-2.0
+HeroUI v3,primitive,autocomplete,Apache-2.0
+HeroUI v3,primitive,avatar-group,Apache-2.0
+HeroUI v3,primitive,avatar,Apache-2.0
+HeroUI v3,primitive,badge,Apache-2.0
+HeroUI v3,primitive,breadcrumbs,Apache-2.0
+HeroUI v3,primitive,button-group,Apache-2.0
+HeroUI v3,primitive,button,Apache-2.0
+HeroUI v3,primitive,calendar-year-picker,Apache-2.0
+HeroUI v3,primitive,calendar,Apache-2.0
+HeroUI v3,primitive,card,Apache-2.0
+HeroUI v3,primitive,checkbox-group,Apache-2.0
+HeroUI v3,primitive,checkbox,Apache-2.0
+HeroUI v3,primitive,chip,Apache-2.0
+HeroUI v3,primitive,close-button,Apache-2.0
+HeroUI v3,primitive,color-area,Apache-2.0
+HeroUI v3,primitive,color-field,Apache-2.0
+HeroUI v3,primitive,color-input-group,Apache-2.0
+HeroUI v3,primitive,color-picker,Apache-2.0
+HeroUI v3,primitive,color-slider,Apache-2.0
+HeroUI v3,primitive,color-swatch-picker,Apache-2.0
+HeroUI v3,primitive,color-swatch,Apache-2.0
+HeroUI v3,primitive,combo-box,Apache-2.0
+HeroUI v3,primitive,date-field,Apache-2.0
+HeroUI v3,primitive,date-input-group,Apache-2.0
+HeroUI v3,primitive,date-picker,Apache-2.0
+HeroUI v3,primitive,date-range-picker,Apache-2.0
+HeroUI v3,primitive,description,Apache-2.0
+HeroUI v3,primitive,disclosure-group,Apache-2.0
+HeroUI v3,primitive,disclosure,Apache-2.0
+HeroUI v3,primitive,drawer,Apache-2.0
+HeroUI v3,primitive,dropdown,Apache-2.0
+HeroUI v3,primitive,empty-state,Apache-2.0
+HeroUI v3,primitive,error-message,Apache-2.0
+HeroUI v3,primitive,field-error,Apache-2.0
+HeroUI v3,primitive,fieldset,Apache-2.0
+HeroUI v3,primitive,header,Apache-2.0
+HeroUI v3,primitive,input-group,Apache-2.0
+HeroUI v3,primitive,input-otp,Apache-2.0
+HeroUI v3,primitive,input,Apache-2.0
+HeroUI v3,primitive,kbd,Apache-2.0
+HeroUI v3,primitive,label,Apache-2.0
+HeroUI v3,primitive,link,Apache-2.0
+HeroUI v3,primitive,list-box-item,Apache-2.0
+HeroUI v3,primitive,list-box-section,Apache-2.0
+HeroUI v3,primitive,list-box,Apache-2.0
+HeroUI v3,primitive,menu-item,Apache-2.0
+HeroUI v3,primitive,menu-section,Apache-2.0
+HeroUI v3,primitive,menu,Apache-2.0
+HeroUI v3,primitive,meter,Apache-2.0
+HeroUI v3,primitive,modal,Apache-2.0
+HeroUI v3,primitive,number-field,Apache-2.0
+HeroUI v3,primitive,pagination,Apache-2.0
+HeroUI v3,primitive,popover,Apache-2.0
+HeroUI v3,primitive,progress-bar,Apache-2.0
+HeroUI v3,primitive,progress-circle,Apache-2.0
+HeroUI v3,primitive,radio-group,Apache-2.0
+HeroUI v3,primitive,radio,Apache-2.0
+HeroUI v3,primitive,range-calendar,Apache-2.0
+HeroUI v3,primitive,scroll-shadow,Apache-2.0
+HeroUI v3,primitive,search-field,Apache-2.0
+HeroUI v3,primitive,select,Apache-2.0
+HeroUI v3,primitive,separator,Apache-2.0
+HeroUI v3,primitive,sheet,Apache-2.0
+HeroUI v3,primitive,skeleton,Apache-2.0
+HeroUI v3,primitive,slider,Apache-2.0
+HeroUI v3,primitive,spinner,Apache-2.0
+HeroUI v3,primitive,surface,Apache-2.0
+HeroUI v3,primitive,switch-group,Apache-2.0
+HeroUI v3,primitive,switch,Apache-2.0
+HeroUI v3,primitive,table,Apache-2.0
+HeroUI v3,primitive,tabs,Apache-2.0
+HeroUI v3,primitive,tag-group,Apache-2.0
+HeroUI v3,primitive,tag,Apache-2.0
+HeroUI v3,primitive,textarea,Apache-2.0
+HeroUI v3,primitive,textfield,Apache-2.0
+HeroUI v3,primitive,time-field,Apache-2.0
+HeroUI v3,primitive,toast,Apache-2.0
+HeroUI v3,primitive,toggle-button-group,Apache-2.0
+HeroUI v3,primitive,toggle-button,Apache-2.0
+HeroUI v3,primitive,toolbar,Apache-2.0
+HeroUI v3,primitive,tooltip,Apache-2.0
+HeroUI v3,primitive,typography,Apache-2.0
+Origin UI (coss),primitive,accordion,MIT
+Origin UI (coss),primitive,alert-dialog,MIT
+Origin UI (coss),primitive,avatar,MIT
+Origin UI (coss),primitive,badge,MIT
+Origin UI (coss),primitive,breadcrumb,MIT
+Origin UI (coss),primitive,button,MIT
+Origin UI (coss),primitive,calendar,MIT
+Origin UI (coss),primitive,calendar-rac,MIT
+Origin UI (coss),primitive,checkbox,MIT
+Origin UI (coss),primitive,checkbox-tree,MIT
+Origin UI (coss),primitive,collapsible,MIT
+Origin UI (coss),primitive,command,MIT
+Origin UI (coss),primitive,cropper,MIT
+Origin UI (coss),primitive,datefield-rac,MIT
+Origin UI (coss),primitive,dialog,MIT
+Origin UI (coss),primitive,dropdown-menu,MIT
+Origin UI (coss),primitive,hover-card,MIT
+Origin UI (coss),primitive,input,MIT
+Origin UI (coss),primitive,label,MIT
+Origin UI (coss),primitive,multiselect,MIT
+Origin UI (coss),primitive,navigation-menu,MIT
+Origin UI (coss),primitive,pagination,MIT
+Origin UI (coss),primitive,popover,MIT
+Origin UI (coss),primitive,progress,MIT
+Origin UI (coss),primitive,radio-group,MIT
+Origin UI (coss),primitive,scroll-area,MIT
+Origin UI (coss),primitive,select-native,MIT
+Origin UI (coss),primitive,select,MIT
+Origin UI (coss),primitive,slider,MIT
+Origin UI (coss),primitive,sonner,MIT
+Origin UI (coss),primitive,stepper,MIT
+Origin UI (coss),primitive,switch,MIT
+Origin UI (coss),primitive,table,MIT
+Origin UI (coss),primitive,tabs,MIT
+Origin UI (coss),primitive,textarea,MIT
+Origin UI (coss),primitive,timeline,MIT
+Origin UI (coss),primitive,toast,MIT
+Origin UI (coss),primitive,toggle,MIT
+Origin UI (coss),primitive,toggle-group,MIT
+Origin UI (coss),primitive,tooltip,MIT
+Origin UI (coss),variant-group,misc x1,MIT
+Origin UI (coss),variant-group,input x59,MIT
+Origin UI (coss),variant-group,label x70,MIT
+Origin UI (coss),variant-group,button x54,MIT
+Origin UI (coss),variant-group,checkbox x20,MIT
+Origin UI (coss),variant-group,radio x20,MIT
+Origin UI (coss),variant-group,switch x17,MIT
+Origin UI (coss),variant-group,slider x27,MIT
+Origin UI (coss),variant-group,alert x12,MIT
+Origin UI (coss),variant-group,notification x22,MIT
+Origin UI (coss),variant-group,banner x12,MIT
+Origin UI (coss),variant-group,dialog x21,MIT
+Origin UI (coss),variant-group,accordion x20,MIT
+Origin UI (coss),variant-group,tooltip x12,MIT
+Origin UI (coss),variant-group,dropdown x15,MIT
+Origin UI (coss),variant-group,popover x9,MIT
+Origin UI (coss),variant-group,avatar x23,MIT
+Origin UI (coss),variant-group,badge x13,MIT
+Origin UI (coss),variant-group,tabs x20,MIT
+Origin UI (coss),variant-group,breadcrumb x8,MIT
+Origin UI (coss),variant-group,pagination x12,MIT
+Origin UI (coss),variant-group,table x20,MIT
+Origin UI (coss),variant-group,calendar x27,MIT
+Origin UI (coss),variant-group,stepper x17,MIT
+Origin UI (coss),variant-group,timeline x12,MIT
+Origin UI (coss),variant-group,upload x12,MIT
+Origin UI (coss),variant-group,image x10,MIT
+Origin UI (coss),variant-group,tree x15,MIT
+Origin UI (coss),variant-group,"navbar, navigation x20",MIT

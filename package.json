@@ -1,0 +1,38 @@
+{
+  "name": "formyn-monorepo",
+  "private": true,
+  "description": "Formyn UI: open-source, AI-native components, blocks and templates.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "turbo run build --filter=./packages/* --filter=./tooling/* --filter=./ai/* && changeset publish",
+    "new": "tsx internal/scripts/new-item.ts",
+    "registry:build": "turbo run build --filter=@formyn/tokens --filter=@formyn/registry-kit && tsx internal/scripts/build-registry.ts",
+    "registry:check": "tsx internal/scripts/check-provenance.ts",
+    "registry:serve": "tsx internal/scripts/serve-registry.ts",
+    "registry:fix": "tsx internal/scripts/check-provenance.ts --fix"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0",
+    "@eslint/js": "^10.0.1",
+    "@formyn-internal/eslint-config": "workspace:*",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
+    "turbo": "^2.11.14",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  }
+}

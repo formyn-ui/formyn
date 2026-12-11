@@ -1,0 +1,10 @@
+{
+  "extends": "@formyn-internal/tsconfig/node-library.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "declaration": false,
+    "declarationMap": false,
+    "allowImportingTsExtensions": true
+  },
+  "include": ["*.ts", "lib/**/*.ts"]
+}

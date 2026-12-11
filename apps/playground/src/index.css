@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@formyn/tokens/css/theme.css";
+
+/* Scan registry items for Tailwind classes. */
+@source "../../../registry";

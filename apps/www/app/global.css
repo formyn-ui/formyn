@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+/* Component tokens (neutral). Previews and live fragments use these, never the brand. */
+@import "@formyn/tokens/css";
+@import "../styles/brand.css";
+@import "../.generated/presets.css";
+
+@source "../../../registry";
+@source "../node_modules/fumadocs-ui/dist";
+
+html {
+  scrollbar-gutter: stable;
+  -webkit-font-smoothing: antialiased;
+}
+
+html > body[data-scroll-locked] {
+  margin-right: 0px !important;
+  --removed-body-scroll-bar-size: 0px !important;
+}
+
+::selection {
+  background: var(--color-ember-200);
+  color: var(--color-graphite-950);
+}
+
+/* The Formyn motif: the slanted piece of the F. Used as the shape for stages, buttons, bullets. */
+@utility motif-notch {
+  clip-path: polygon(
+    var(--notch, 72px) 0,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0 calc(var(--notch, 72px) * 1.18)
+  );
+}
+@utility motif-slant {
+  clip-path: polygon(0.42em 0, 100% 0, calc(100% - 0.42em) 100%, 0 100%);
+}
+
+/* Preview stage: neutral component tokens, re-scoped so presets can be swapped per preview. */
+[data-preview] {
+  background: var(--background);
+  color: var(--foreground);
+}

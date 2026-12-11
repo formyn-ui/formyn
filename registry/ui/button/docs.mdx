@@ -1,0 +1,61 @@
+---
+title: Button
+description: Triggers an action. Six variants, six sizes, a loading state and asChild for links.
+---
+
+<Preview name="button/default" />
+
+## Installation
+
+<InstallTabs name="button" />
+
+## Usage
+
+```tsx
+import { Button } from "@/components/ui/button"
+
+;<Button variant="outline">Cancel</Button>
+```
+
+## Examples
+
+### Variants
+
+<Preview name="button/variants" />
+
+### Sizes
+
+<Preview name="button/sizes" />
+
+### Loading
+
+`loading` shows a spinner, sets `aria-busy` and disables the button until the work finishes.
+
+<Preview name="button/loading" />
+
+### As a link
+
+Use `asChild` to give a link the button styles. The rendered element stays an `<a>`.
+
+<Preview name="button/as-link" />
+
+## Props
+
+| Prop      | Type                                                                          | Default     |
+| --------- | ----------------------------------------------------------------------------- | ----------- |
+| `variant` | `"default" \| "secondary" \| "outline" \| "ghost" \| "destructive" \| "link"` | `"default"` |
+| `size`    | `"sm" \| "default" \| "lg" \| "icon" \| "icon-sm" \| "icon-lg"`               | `"default"` |
+| `loading` | `boolean`                                                                     | `false`     |
+| `asChild` | `boolean`                                                                     | `false`     |
+
+All native `<button>` props are passed through.
+
+## Accessibility
+
+- Renders a native `<button>`, so Enter and Space work.
+- Icon-only buttons need an `aria-label`.
+- Under `prefers-reduced-motion`, the press animation is off and the spinner slows down.
+
+## Credits
+
+Based on [shadcn/ui](https://github.com/shadcn-ui/ui) (MIT). Built on [Radix UI](https://www.radix-ui.com).

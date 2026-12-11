@@ -1,0 +1,45 @@
+{
+  "name": "www",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "tsx ../../internal/scripts/sync-docs.ts",
+    "predev": "pnpm sync",
+    "dev": "next dev -p 4600",
+    "prebuild": "pnpm sync",
+    "build": "next build",
+    "start": "next start -p 4600",
+    "typecheck": "pnpm sync && next typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "fumadocs-core": "16.20.4",
+    "fumadocs-mdx": "16.1.1",
+    "fumadocs-ui": "16.20.4",
+    "next": "16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "lucide-react": "^1.89.0",
+    "radix-ui": "^1.8.4",
+    "sonner": "^2.0.8",
+    "cmdk": "^1.1.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.3",
+    "input-otp": "^1.5.0"
+  },
+  "devDependencies": {
+    "@formyn-internal/registry": "workspace:*",
+    "@formyn/tokens": "workspace:*",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/mdx": "^2.0.14",
+    "@types/node": "^24",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "tw-animate-css": "^1.4.0",
+    "typescript": "~6.0.0"
+  }
+}

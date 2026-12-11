@@ -1,0 +1,65 @@
+{
+  "name": "@formyn/tokens",
+  "version": "0.0.1",
+  "description": "Design tokens for Formyn UI: neutral, themeable CSS variables for Tailwind CSS v4, with presets.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://formyn.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/formyn-ui/formyn.git",
+    "directory": "packages/tokens"
+  },
+  "bugs": "https://github.com/formyn-ui/formyn/issues",
+  "keywords": [
+    "formyn",
+    "ui",
+    "react",
+    "tailwind",
+    "shadcn",
+    "mcp",
+    "components"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./css": {
+      "style": "./dist/css/index.css",
+      "default": "./dist/css/index.css"
+    },
+    "./css/theme.css": {
+      "style": "./dist/css/theme.css",
+      "default": "./dist/css/theme.css"
+    },
+    "./css/themes/*": {
+      "style": "./dist/css/themes/*",
+      "default": "./dist/css/themes/*"
+    },
+    "./tokens.json": "./dist/tokens.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node dist/emit.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "@formyn-internal/tsconfig": "workspace:*",
+    "@types/node": "^26.6.12"
+  },
+  "style": "./dist/css/index.css",
+  "sideEffects": [
+    "*.css"
+  ]
+}

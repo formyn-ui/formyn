@@ -1,0 +1,14 @@
+:root {
+  --formyn-ink: #101010;
+  --formyn-graphite: #242424;
+  --formyn-ash: #525252;
+  --formyn-mist: #d4d4d4;
+  --formyn-porcelain: #fafaf9;
+  --formyn-font: Inter, sans-serif;
+  --formyn-background: var(--formyn-porcelain);
+  --formyn-foreground: var(--formyn-ink);
+}
+.dark {
+  --formyn-background: var(--formyn-ink);
+  --formyn-foreground: var(--formyn-porcelain);
+}

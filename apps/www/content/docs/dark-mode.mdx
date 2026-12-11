@@ -1,0 +1,20 @@
+---
+title: Dark mode
+description: Toggle a .dark class on the root element. Every component has dark tokens.
+---
+
+Formyn uses class-based dark mode. Each base defines a `.dark` block, and Tailwind's `dark:` variant is set to match it:
+
+```css
+@custom-variant dark (&:where(.dark, .dark *));
+```
+
+Put `class="dark"` on `<html>` to switch. In Next.js, [`next-themes`](https://github.com/pacocoursey/next-themes) handles this and remembers the choice.
+
+## Switch without flashing
+
+Turn off transitions for the instant the theme changes, so colors don't animate across the whole page. With `next-themes`, pass `disableTransitionOnChange`.
+
+## Dark is its own palette
+
+Dark tokens aren't inverted light tokens. Surfaces get lighter as they rise, borders use translucent white, and shadows give way to tone steps because shadows barely show on dark grounds.

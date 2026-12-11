@@ -1,0 +1,16 @@
+name: Component request
+description: Suggest a component, block or template
+labels: ["request"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do?
+      description: Describe the behavior. Links to examples are welcome, but we never copy restricted code.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Primitive, Motion / effect, Block, Template]

@@ -1,0 +1,27 @@
+---
+title: For AI agents
+description: How coding agents find, read and install Formyn components.
+---
+
+Formyn is written to be used by people and by the agents working next to them.
+
+## Machine-readable docs
+
+- [`/llms.txt`](/llms.txt) lists every page with a one-line summary.
+- [`/llms-full.txt`](/llms-full.txt) is the whole documentation as one Markdown file.
+- Add `.md` to any docs URL for its Markdown version, for example [`/docs/components/dialog.md`](/docs/components/dialog.md). Requests that send `Accept: text/markdown` get Markdown automatically.
+
+## The registry
+
+Every component is a JSON file in the [shadcn registry format](https://ui.shadcn.com/docs/registry) at `https://formyn.dev/r/{name}.json`, and [`/r/registry.json`](/r/registry.json) lists them all. Each item carries its description, dependencies, accessibility notes and when to use it, so an agent can pick the right one.
+
+Tell your agent:
+
+```txt
+Use components from the Formyn registry (https://formyn.dev/r/registry.json).
+Install with: pnpm dlx shadcn@latest add https://formyn.dev/r/<name>.json
+```
+
+## Coming next
+
+An MCP server (`@formyn/mcp`) and agent skills are planned so agents can search the catalog and install components directly. Follow progress on [GitHub](https://github.com/formyn-ui/formyn).

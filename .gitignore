@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.turbo/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log
+# generated registry output
+apps/www/public/r/
+# local Claude settings
+.claude/settings.local.json
+
+# third-party research downloads (kept local, not redistributed)
+research/sources/
+
+# visual baselines are committed from CI (linux) only
+apps/playground/tests/__snapshots__/win32/
+apps/playground/tests/__snapshots__/darwin/
+apps/playground/test-results/
+apps/playground/playwright-report/
+.taste-skill/
+research/reference-docs/

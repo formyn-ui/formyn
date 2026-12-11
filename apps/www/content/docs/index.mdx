@@ -1,0 +1,35 @@
+---
+title: Introduction
+description: Open-source React components you install as source and own, for people and for AI agents.
+---
+
+Formyn UI is a library of React components, motion and page blocks. You don't install it as a dependency. You add each piece to your project as source code with the shadcn CLI, then change it however you like.
+
+<Preview name="dialog/default" />
+
+## What makes it different
+
+- **Neutral by design.** Components carry no Formyn colors. They read your theme tokens, so they look like your product, not ours.
+- **Motion with manners.** Every overlay grows from its trigger, exits faster than it enters and cross-fades when someone asks for reduced motion.
+- **Checked, not promised.** Each component ships with tests, an axe accessibility check on every demo and visual snapshots in light and dark.
+- **Readable by agents.** Every page has a Markdown version, the whole site is in [`/llms.txt`](/llms.txt), and the registry speaks the shadcn format, so coding agents can find and install components without guessing.
+- **Credited.** Code adapted from other open-source projects says so in the file header and in [Credits](/docs/credits).
+
+## Built on
+
+[Radix UI](https://www.radix-ui.com) primitives, [Tailwind CSS v4](https://tailwindcss.com), and the [shadcn registry](https://ui.shadcn.com/docs/registry) format. If you already use shadcn/ui, Formyn components drop in next to yours.
+
+## Next
+
+<Cards>
+  <Card
+    title="Installation"
+    href="/docs/installation"
+    description="Set up a project and add your first component."
+  />
+  <Card
+    title="Components"
+    href="/docs/components"
+    description="Browse every component with live previews."
+  />
+</Cards>

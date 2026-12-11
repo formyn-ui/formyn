@@ -1,0 +1,51 @@
+{
+  "name": "@formyn/mcp",
+  "version": "0.0.1",
+  "description": "MCP server for Formyn UI: lets AI agents search, install and compose Formyn components.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://formyn.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/formyn-ui/formyn.git",
+    "directory": "ai/mcp"
+  },
+  "bugs": "https://github.com/formyn-ui/formyn/issues",
+  "keywords": [
+    "formyn",
+    "ui",
+    "react",
+    "tailwind",
+    "shadcn",
+    "mcp",
+    "components"
+  ],
+  "bin": {
+    "formyn-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "@formyn-internal/tsconfig": "workspace:*",
+    "@types/node": "^26.6.12"
+  }
+}

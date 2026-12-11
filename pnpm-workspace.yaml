@@ -1,0 +1,8 @@
+packages:
+  - "apps/*"
+  - "registry"
+  - "packages/*"
+  - "tooling/*"
+  - "ai/*"
+  - "templates/*"
+  - "internal/*"

@@ -1,0 +1,94 @@
+---
+title: Installation
+description: Add Formyn components to any React project that uses Tailwind CSS v4.
+---
+
+Formyn uses the [shadcn CLI](https://ui.shadcn.com/docs/cli). If your project already runs shadcn/ui, skip to step 3.
+
+<Steps>
+<Step>
+
+### Create or open a project
+
+Any React framework works: Next.js, Vite, React Router, TanStack Start, Astro.
+
+```bash
+pnpm create next-app@latest my-app
+```
+
+</Step>
+<Step>
+
+### Initialize shadcn
+
+This sets up Tailwind CSS v4, the `cn()` helper and the `@/components` alias.
+
+```bash
+pnpm dlx shadcn@latest init
+```
+
+</Step>
+<Step>
+
+### Add a component
+
+Point the CLI at a Formyn registry item. It copies the source into `components/ui` and installs its dependencies.
+
+```bash
+pnpm dlx shadcn@latest add https://formyn.dev/r/button.json
+```
+
+</Step>
+<Step>
+
+### Use it
+
+```tsx
+import { Button } from "@/components/ui/button"
+
+export default function Page() {
+  return <Button>Ship it</Button>
+}
+```
+
+</Step>
+</Steps>
+
+## Use a short name
+
+Add Formyn as a namespaced registry in `components.json`, then install by name:
+
+```json title="components.json"
+{
+  "registries": {
+    "@formyn": "https://formyn.dev/r/{name}.json"
+  }
+}
+```
+
+```bash
+pnpm dlx shadcn@latest add @formyn/button @formyn/dialog
+```
+
+## Add the theme tokens
+
+Components read semantic tokens like `--background` and `--primary`. shadcn's `init` already defines them. To start from a Formyn base instead, install one:
+
+```bash
+pnpm dlx shadcn@latest add https://formyn.dev/r/theme-stone.json
+```
+
+Bases: `theme-neutral`, `theme-stone`, `theme-zinc`, `theme-gray`, `theme-slate`. See [Theming](/docs/theming).
+
+## Motion utilities
+
+Overlays use enter and exit classes from [`tw-animate-css`](https://github.com/Wombosvideo/tw-animate-css). shadcn's `init` adds it. If your project doesn't have it:
+
+```bash
+pnpm add tw-animate-css
+```
+
+```css title="globals.css"
+@import "tailwindcss";
+@import "tw-animate-css";
+```

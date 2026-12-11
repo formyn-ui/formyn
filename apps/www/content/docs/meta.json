@@ -1,0 +1,17 @@
+{
+  "title": "Docs",
+  "pages": [
+    "---Get started---",
+    "index",
+    "installation",
+    "ai",
+    "---Foundations---",
+    "theming",
+    "dark-mode",
+    "motion-and-accessibility",
+    "---Components---",
+    "...components",
+    "---Project---",
+    "credits"
+  ]
+}
