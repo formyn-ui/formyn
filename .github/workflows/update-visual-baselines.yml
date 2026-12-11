@@ -6,7 +6,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   update:
@@ -22,9 +21,13 @@ jobs:
       - run: pnpm --filter @formyn/tokens build
       - run: pnpm --filter @formyn-internal/playground exec playwright install --with-deps chromium
       - run: pnpm --filter @formyn-internal/playground test:visual --update-snapshots
-      - uses: peter-evans/create-pull-request@v7
-        with:
-          branch: chore/visual-baselines
-          title: "chore: update visual baselines"
-          commit-message: "chore: update visual baselines"
-          add-paths: apps/playground/tests/__snapshots__/linux
+      # Pushes the new Linux screenshots to a branch. Open the PR from it by hand
+      # (Actions is not allowed to open pull requests in this repo).
+      - name: Push baselines branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c chore/visual-baselines
+          git add apps/playground/tests/__snapshots__/linux
+          git commit -m "chore: update visual baselines"
+          git push --force origin chore/visual-baselines
