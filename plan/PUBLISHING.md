@@ -113,3 +113,11 @@ At https://github.com/organizations/formyn-ui/settings:
 - **Authentication security:** require 2FA for members.
 - In the repo's **Settings → Code security**: enable private vulnerability reporting, Dependabot alerts and secret scanning.
 - **Settings → Branches:** add a ruleset for `main` that requires a pull request and the **CI / check** status.
+
+## Turn on the Release workflow
+
+The Release workflow is skipped until the repository variable `NPM_PUBLISHING` is `on`. Set it after the trusted publishers exist:
+
+```bash
+gh variable set NPM_PUBLISHING --body on -R formyn-ui/formyn
+```

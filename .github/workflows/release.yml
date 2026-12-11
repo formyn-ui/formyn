@@ -17,7 +17,8 @@ permissions:
 
 jobs:
   release:
-    if: github.repository == 'formyn-ui/formyn'
+    # Off until npm is set up: set the repo variable NPM_PUBLISHING=on (Settings → Variables).
+    if: github.repository == 'formyn-ui/formyn' && vars.NPM_PUBLISHING == 'on'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
