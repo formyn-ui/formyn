@@ -11,7 +11,7 @@ Tagline from the brand kit: **"Interfaces with intention."**
                ┌──────────────── packages/registry (single source of truth: .tsx + meta) ───────────────┐
                │                                                                                     │
    formyn.dev (docs + live preview)   /r/*.json (shadcn registry)   formyn CLI   @formyn/mcp   skills/ + llms.txt
-        humans browse & copy           npx shadcn add @formyn/x      npx formyn    AI agents     AI agents
+        humans browse & copy           npx shadcn add @formyn/x      npx @formyn/cli    AI agents     AI agents
 ```
 
 Every item is written once and appears automatically in all five channels.
@@ -220,7 +220,7 @@ Typography (from the logo): **Inter Variable** for UI and headings, **Geist Mono
 ### Landing page sections
 
 1. Floating nav: logo, Docs, Components, Blocks, Templates, GitHub stars, ⌘K.
-2. Hero: "Interfaces with intention." Subline: "Open-source components, blocks and full sites, ready for humans _and_ AI agents." CTAs: **Browse components** (ember) and `npx formyn init` (copy). Background: a quiet `GridPattern` with an ember spotlight that follows the cursor.
+2. Hero: "Interfaces with intention." Subline: "Open-source components, blocks and full sites, ready for humans _and_ AI agents." CTAs: **Browse components** (ember) and `npx @formyn/cli init` (copy). Background: a quiet `GridPattern` with an ember spotlight that follows the cursor.
 3. A live "agent demo" strip: a terminal-style animation showing _"Claude, build me a pricing page with Formyn"_ → the MCP picks blocks → the page renders.
 4. Counts with `NumberFlow`: components, blocks, templates, all free and MIT.
 5. Bento of the four layers: Primitives, Motion, Blocks, Templates.

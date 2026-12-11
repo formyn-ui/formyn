@@ -1,5 +1,5 @@
 {
-  "name": "formyn",
+  "name": "@formyn/cli",
   "version": "0.0.1",
   "description": "The Formyn UI CLI: add components, blocks and templates to your project.",
   "license": "MIT",

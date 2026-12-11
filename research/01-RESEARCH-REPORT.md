@@ -102,7 +102,7 @@ _This is a reading of public license texts, not legal advice._
 - Users install with `npx shadcn@latest add @formyn/marquee` after adding `"@formyn": "https://formyn.dev/r/{name}.json"` to `components.json`. **Listing in the official directory** makes `@formyn/x` work with no config.
 - **MCP comes free:** the official shadcn MCP works with any registry that serves `/r/registry.json`. Schemas are saved in `research/reference-docs/`.
 
-### 4.2 Own CLI (`npx formyn add …`)
+### 4.2 Own CLI (`npx @formyn/cli add …`)
 
 - A thin wrapper over the same registry JSON: `formyn init`, `add`, `list`, `theme`, `template <name>`, `mcp init`. This gives you brand recall and template scaffolding that shadcn lacks.
 

@@ -183,7 +183,7 @@ Paid "Pro" tiers elsewhere (Magic UI Pro, Aceternity Pro, Tailark, shadcnblocks)
 | 11  | **Event / conference**       | home, schedule, speakers, tickets                   | P2                        |
 | 12  | **E-commerce storefront**    | home, PLP, PDP, cart                                | P2                        |
 
-Each template ships as a registry `page` item (`npx formyn template saas`), a GitHub template repo with a one-click deploy button, and a full-screen live preview at `formyn.dev/templates/<name>`.
+Each template ships as a registry `page` item (`npx @formyn/cli template saas`), a GitHub template repo with a one-click deploy button, and a full-screen live preview at `formyn.dev/templates/<name>`.
 
 ---
 

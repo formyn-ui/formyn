@@ -1,4 +1,4 @@
-# formyn
+# @formyn/cli
 
 The Formyn UI CLI: add components, blocks and templates to your project.
 

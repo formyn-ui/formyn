@@ -65,7 +65,7 @@ This publishes version `0.0.1` of:
 | ---------------------- | ----------------------- |
 | `@formyn/tokens`       | `packages/tokens`       |
 | `@formyn/registry-kit` | `packages/registry-kit` |
-| `formyn`               | `tooling/cli`           |
+| `@formyn/cli`          | `tooling/cli`           |
 | `create-formyn`        | `tooling/create-formyn` |
 | `@formyn/mcp`          | `ai/mcp`                |
 
